@@ -1,0 +1,86 @@
+.ai-agent {
+    padding: 10rem 0;
+    background: black;
+    /* Contrast section */
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.agent-center-stage {
+    position: relative;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.agent-core {
+    position: relative;
+    z-index: 10;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 3rem;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brain-container {
+    width: 80px;
+    height: 80px;
+    background: white;
+    color: black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 2rem;
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.2);
+}
+
+.brain-container svg {
+    color: black;
+}
+
+.agent-core h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.agent-core p {
+    color: #a3a3a3;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Orbiting Profiles */
+.orbit-field {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    /* Let clicks pass through */
+}
+
+.orbit-profile {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    padding: 4px;
+    transition: transform 0.1s linear;
+}
+
+.orbit-profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    filter: grayscale(100%);
+}

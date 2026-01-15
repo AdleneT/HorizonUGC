@@ -1,0 +1,48 @@
+/* Color Palette - Monochrome Ultra-Premium */
+:root {
+  /* Surfaces & Backgrounds */
+  --color-bg: #f9f9f9;
+  /* Soft Off-white base */
+  --color-bg-secondary: #ffffff;
+  /* Pure White */
+
+  /* Text & Content */
+  --color-text-primary: #111111;
+  /* Almost Black (Softened) */
+  --color-text-secondary: #555555;
+  /* Neutral Gray */
+
+  /* Brand Accents - Monochrome */
+  --color-primary: #171717;
+  /* Neutral 900 */
+  --color-accent: #404040;
+  /* Neutral 700 */
+
+  /* The Premium Gradient: Dark Gray to Black */
+  --gradient-main: linear-gradient(135deg, #262626 0%, #000000 100%);
+  --gradient-text: linear-gradient(135deg, #333333 0%, #000000 100%);
+  --gradient-bg: linear-gradient(to bottom, #ffffff, #f4f4f5);
+  /* Subtle white to gray fade */
+
+  /* Surfaces */
+  --surface-glass: rgba(255, 255, 255, 0.6);
+  --surface-border: rgba(0, 0, 0, 0.06);
+  /* Very subtle border */
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing Standard - FIXED */
+  --section-padding: 8rem 0;
+  --container-width: 1200px;
+  --container-padding: clamp(2rem, 5vw, 4rem);
+  /* Dynamic Safety Padding */
+  --header-height: 80px;
+
+  /* Shadows - Minimalist */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 25px -3px rgba(0, 0, 0, 0.08);
+  /* Soft diffuse shadow */
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.03);
+}

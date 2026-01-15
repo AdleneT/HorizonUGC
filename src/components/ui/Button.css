@@ -1,0 +1,73 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: none;
+    border-radius: 6px;
+    /* Squarer, more technical/premium look */
+    font-weight: 500;
+    font-family: var(--font-sans);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    letter-spacing: -0.01em;
+}
+
+/* Sizes */
+.btn--sm {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+}
+
+.btn--md {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+}
+
+.btn--lg {
+    padding: 1rem 2.5rem;
+    font-size: 1rem;
+}
+
+/* Variants */
+.btn--primary {
+    background: black;
+    /* Pure Black */
+    color: white;
+    border: 1px solid black;
+}
+
+.btn--primary:hover {
+    background: #222;
+    /* Charcoal */
+    transform: translateY(-1px);
+}
+
+.btn--secondary {
+    background: transparent;
+    color: var(--color-text-primary);
+    border: 1px solid var(--surface-border);
+}
+
+.btn--secondary:hover {
+    background: white;
+    border-color: black;
+    /* High contrast hover */
+}
+
+.btn--outline {
+    background: transparent;
+    border: 1px solid var(--surface-border);
+    color: var(--color-text-primary);
+}
+
+.btn--outline:hover {
+    border-color: black;
+    background: white;
+}
+
+.btn:active {
+    transform: translateY(0);
+}

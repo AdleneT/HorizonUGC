@@ -1,0 +1,82 @@
+.proof {
+    padding: var(--section-padding);
+    background: transparent;
+}
+
+.logos-section {
+    text-align: center;
+    margin-bottom: 10rem;
+    /* Space before FAQ */
+}
+
+.logos-title {
+    color: var(--color-text-secondary);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+    opacity: 0.7;
+}
+
+.logos-grid {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: black;
+    opacity: 0.8;
+    letter-spacing: -0.03em;
+}
+
+.faq-section {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.faq-section .section-title {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.faq-grid {
+    display: flex;
+    flex-direction: column;
+}
+
+.faq-item {
+    border-top: 1px solid var(--surface-border);
+    padding: 2rem 0;
+}
+
+.faq-item:last-child {
+    border-bottom: 1px solid var(--surface-border);
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    font-size: 1.1rem;
+    cursor: pointer;
+    color: var(--color-text-primary);
+    transition: opacity 0.2s;
+}
+
+.faq-question:hover {
+    opacity: 0.7;
+}
+
+.faq-answer {
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin-top: 1rem;
+    padding-right: 2rem;
+}
